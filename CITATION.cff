@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the associated QPESL manuscript when using this artifact."
+title: "QPESL research artifact"
+authors:
+  - family-names: Khan
+    given-names: Taimoor
+  - family-names: Marwat
+    given-names: Waqas Kamran
+  - family-names: Younas
+    given-names: Muhammad Atik
+  - family-names: Shehazad
+    given-names: Muhammad Khuram
+repository-code: "https://github.com/taimoork1414-sketch/QPESL"
