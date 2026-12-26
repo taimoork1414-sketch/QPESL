@@ -7,7 +7,7 @@ Research artifact for the QPESL study: experiment code, Kaggle notebook, manuscr
 - Taimoor Khan
 - Waqas Kamran Marwat
 - Muhammad Atik Younas
-- Muhammad Khuram Shehzad
+- Muhammad Khuram Shahzad
 
 ## Repository contents
 
