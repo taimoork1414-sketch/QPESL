@@ -1,0 +1,745 @@
+{
+  "validation_accuracy": 0.9220090744161584,
+  "macro_f1": 0.8698734223842621,
+  "validation_loss": 0.31424803285917735,
+  "estimated_split_boundary_payload_bytes": 5655871488,
+  "runtime_seconds": 2611.574661147999,
+  "seed": 1,
+  "configuration": "baseline",
+  "num_clients": 10,
+  "epochs": 80,
+  "batch_size": 64,
+  "test_batch_size": 256,
+  "num_classes": 10,
+  "extra_flags": "--keep_model_objects --eval_inference",
+  "dataset": "FMNIST",
+  "vary_partition": true,
+  "test_accuracy": 0.9253496978480946,
+  "test_macro_f1": 0.8724487721920013,
+  "no_early_stop_for": "baseline,int8",
+  "no_early_stop": true,
+  "reported_stage": "validation",
+  "reported_epoch": 79,
+  "history": [
+    {
+      "accuracy": 0.6837242154068014,
+      "communication_float_bytes": 4036980736,
+      "communication_transmitted_bytes": 4036980736,
+      "epoch": 0,
+      "loss": 1.5542853236198426,
+      "macro_f1": 0.5786528170108796,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.7996962745726512,
+      "communication_float_bytes": 4057473024,
+      "communication_transmitted_bytes": 4057473024,
+      "epoch": 1,
+      "loss": 0.5946090299636125,
+      "macro_f1": 0.7357153713703155,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.8520470393590813,
+      "communication_float_bytes": 4077965312,
+      "communication_transmitted_bytes": 4077965312,
+      "epoch": 2,
+      "loss": 0.39879889246076344,
+      "macro_f1": 0.7944847464561462,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.8744344057117818,
+      "communication_float_bytes": 4098457600,
+      "communication_transmitted_bytes": 4098457600,
+      "epoch": 3,
+      "loss": 0.3385300630703568,
+      "macro_f1": 0.8166897118091583,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.8880119661785557,
+      "communication_float_bytes": 4118949888,
+      "communication_transmitted_bytes": 4118949888,
+      "epoch": 4,
+      "loss": 0.31686531007289886,
+      "macro_f1": 0.8324214160442353,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9036090101054521,
+      "communication_float_bytes": 4139442176,
+      "communication_transmitted_bytes": 4139442176,
+      "epoch": 5,
+      "loss": 0.2715816143900156,
+      "macro_f1": 0.8549513757228852,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.8868168500760529,
+      "communication_float_bytes": 4159934464,
+      "communication_transmitted_bytes": 4159934464,
+      "epoch": 6,
+      "loss": 0.30795620623975994,
+      "macro_f1": 0.8332428753376007,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9056234940017106,
+      "communication_float_bytes": 4180426752,
+      "communication_transmitted_bytes": 4180426752,
+      "epoch": 7,
+      "loss": 0.2811172120273113,
+      "macro_f1": 0.8564746975898743,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.901620101328073,
+      "communication_float_bytes": 4200919040,
+      "communication_transmitted_bytes": 4200919040,
+      "epoch": 8,
+      "loss": 0.2840101715177298,
+      "macro_f1": 0.8567591667175293,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9019960299235755,
+      "communication_float_bytes": 4221411328,
+      "communication_transmitted_bytes": 4221411328,
+      "epoch": 9,
+      "loss": 0.28695438662543893,
+      "macro_f1": 0.8505536258220673,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9124170167883976,
+      "communication_float_bytes": 4241903616,
+      "communication_transmitted_bytes": 4241903616,
+      "epoch": 10,
+      "loss": 0.25176343508064747,
+      "macro_f1": 0.8624248206615448,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9108170167883977,
+      "communication_float_bytes": 4262395904,
+      "communication_transmitted_bytes": 4262395904,
+      "epoch": 11,
+      "loss": 0.26946373662212864,
+      "macro_f1": 0.861495417356491,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9096361788498294,
+      "communication_float_bytes": 4282888192,
+      "communication_transmitted_bytes": 4282888192,
+      "epoch": 12,
+      "loss": 0.27200106298550963,
+      "macro_f1": 0.8594075858592987,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9096217976648917,
+      "communication_float_bytes": 4303380480,
+      "communication_transmitted_bytes": 4303380480,
+      "epoch": 13,
+      "loss": 0.2769772368017584,
+      "macro_f1": 0.8625992178916931,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9128298043478373,
+      "communication_float_bytes": 4323872768,
+      "communication_transmitted_bytes": 4323872768,
+      "epoch": 14,
+      "loss": 0.27445153342559936,
+      "macro_f1": 0.8620002567768097,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9104137522716493,
+      "communication_float_bytes": 4344365056,
+      "communication_transmitted_bytes": 4344365056,
+      "epoch": 15,
+      "loss": 0.2765814828686416,
+      "macro_f1": 0.8648763537406922,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9160249978709338,
+      "communication_float_bytes": 4364857344,
+      "communication_transmitted_bytes": 4364857344,
+      "epoch": 16,
+      "loss": 0.2597640547901392,
+      "macro_f1": 0.8737754166126251,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9172170041430341,
+      "communication_float_bytes": 4385349632,
+      "communication_transmitted_bytes": 4385349632,
+      "epoch": 17,
+      "loss": 0.28041706029325725,
+      "macro_f1": 0.8748610138893127,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9208154489181505,
+      "communication_float_bytes": 4405841920,
+      "communication_transmitted_bytes": 4405841920,
+      "epoch": 18,
+      "loss": 0.270626056753099,
+      "macro_f1": 0.875165581703186,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9152330687097445,
+      "communication_float_bytes": 4426334208,
+      "communication_transmitted_bytes": 4426334208,
+      "epoch": 19,
+      "loss": 0.2855325329583138,
+      "macro_f1": 0.8648221135139466,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9152057970992052,
+      "communication_float_bytes": 4446826496,
+      "communication_transmitted_bytes": 4446826496,
+      "epoch": 20,
+      "loss": 0.28127567349001764,
+      "macro_f1": 0.8666664779186248,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9196041906735024,
+      "communication_float_bytes": 4467318784,
+      "communication_transmitted_bytes": 4467318784,
+      "epoch": 21,
+      "loss": 0.27090185498818753,
+      "macro_f1": 0.8715473771095276,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.917212197356448,
+      "communication_float_bytes": 4487811072,
+      "communication_transmitted_bytes": 4487811072,
+      "epoch": 22,
+      "loss": 0.27028576992452147,
+      "macro_f1": 0.8688883244991302,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9180138423376064,
+      "communication_float_bytes": 4508303360,
+      "communication_transmitted_bytes": 4508303360,
+      "epoch": 23,
+      "loss": 0.26988131559919565,
+      "macro_f1": 0.8677781164646149,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.918407416479954,
+      "communication_float_bytes": 4528795648,
+      "communication_transmitted_bytes": 4528795648,
+      "epoch": 24,
+      "loss": 0.27438214430585506,
+      "macro_f1": 0.8670957386493683,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9136202168395986,
+      "communication_float_bytes": 4549287936,
+      "communication_transmitted_bytes": 4549287936,
+      "epoch": 25,
+      "loss": 0.28169516375637615,
+      "macro_f1": 0.8668335855007172,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9140266298970461,
+      "communication_float_bytes": 4569780224,
+      "communication_transmitted_bytes": 4569780224,
+      "epoch": 26,
+      "loss": 0.2933497336227447,
+      "macro_f1": 0.8711108446121216,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9204106808418612,
+      "communication_float_bytes": 4590272512,
+      "communication_transmitted_bytes": 4590272512,
+      "epoch": 27,
+      "loss": 0.2780483867507428,
+      "macro_f1": 0.8740525722503663,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9176090742613173,
+      "communication_float_bytes": 4610764800,
+      "communication_transmitted_bytes": 4610764800,
+      "epoch": 28,
+      "loss": 0.28177183291409164,
+      "macro_f1": 0.8658786535263061,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9188090742613172,
+      "communication_float_bytes": 4631257088,
+      "communication_transmitted_bytes": 4631257088,
+      "epoch": 29,
+      "loss": 0.2840142210479826,
+      "macro_f1": 0.8684705674648285,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9180058358095021,
+      "communication_float_bytes": 4651749376,
+      "communication_transmitted_bytes": 4651749376,
+      "epoch": 30,
+      "loss": 0.28972802581265567,
+      "macro_f1": 0.86936656832695,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9192042421840039,
+      "communication_float_bytes": 4672241664,
+      "communication_transmitted_bytes": 4672241664,
+      "epoch": 31,
+      "loss": 0.2820067345164716,
+      "macro_f1": 0.8710355758666992,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9216123130228148,
+      "communication_float_bytes": 4692733952,
+      "communication_transmitted_bytes": 4692733952,
+      "epoch": 32,
+      "loss": 0.28463207054883244,
+      "macro_f1": 0.8745741903781891,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9200155130740157,
+      "communication_float_bytes": 4713226240,
+      "communication_transmitted_bytes": 4713226240,
+      "epoch": 33,
+      "loss": 0.2888456246466376,
+      "macro_f1": 0.8737565636634826,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9196106680416565,
+      "communication_float_bytes": 4733718528,
+      "communication_transmitted_bytes": 4733718528,
+      "epoch": 34,
+      "loss": 0.2889443131862208,
+      "macro_f1": 0.8748569548130035,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9232026357583012,
+      "communication_float_bytes": 4754210816,
+      "communication_transmitted_bytes": 4754210816,
+      "epoch": 35,
+      "loss": 0.2840743210632354,
+      "macro_f1": 0.8760061383247375,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9232058358095021,
+      "communication_float_bytes": 4774703104,
+      "communication_transmitted_bytes": 4774703104,
+      "epoch": 36,
+      "loss": 0.2883352253586054,
+      "macro_f1": 0.8746601641178131,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9196058486097067,
+      "communication_float_bytes": 4795195392,
+      "communication_transmitted_bytes": 4795195392,
+      "epoch": 37,
+      "loss": 0.2899607151397504,
+      "macro_f1": 0.8699876248836518,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9204074807906604,
+      "communication_float_bytes": 4815687680,
+      "communication_transmitted_bytes": 4815687680,
+      "epoch": 38,
+      "loss": 0.29460749397985636,
+      "macro_f1": 0.8718383848667145,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9220123002226099,
+      "communication_float_bytes": 4836179968,
+      "communication_transmitted_bytes": 4836179968,
+      "epoch": 39,
+      "loss": 0.2952789703733288,
+      "macro_f1": 0.8756143569946289,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9216090744161584,
+      "communication_float_bytes": 4856672256,
+      "communication_transmitted_bytes": 4856672256,
+      "epoch": 40,
+      "loss": 0.29482361203990876,
+      "macro_f1": 0.8742140531539917,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9224090744161584,
+      "communication_float_bytes": 4877164544,
+      "communication_transmitted_bytes": 4877164544,
+      "epoch": 41,
+      "loss": 0.29509774008765816,
+      "macro_f1": 0.8750877797603607,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9204074422352049,
+      "communication_float_bytes": 4897656832,
+      "communication_transmitted_bytes": 4897656832,
+      "epoch": 42,
+      "loss": 0.29781696228310467,
+      "macro_f1": 0.8720608651638031,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9212058486097069,
+      "communication_float_bytes": 4918149120,
+      "communication_transmitted_bytes": 4918149120,
+      "epoch": 43,
+      "loss": 0.2961184785992373,
+      "macro_f1": 0.8715954661369324,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.92321230022261,
+      "communication_float_bytes": 4938641408,
+      "communication_transmitted_bytes": 4938641408,
+      "epoch": 44,
+      "loss": 0.29428238547407093,
+      "macro_f1": 0.8762161672115326,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9232106680416564,
+      "communication_float_bytes": 4959133696,
+      "communication_transmitted_bytes": 4959133696,
+      "epoch": 45,
+      "loss": 0.29450913015753033,
+      "macro_f1": 0.878125935792923,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9232122616671544,
+      "communication_float_bytes": 4979625984,
+      "communication_transmitted_bytes": 4979625984,
+      "epoch": 46,
+      "loss": 0.2930757202440873,
+      "macro_f1": 0.8760654866695404,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9212170682988994,
+      "communication_float_bytes": 5000118272,
+      "communication_transmitted_bytes": 5000118272,
+      "epoch": 47,
+      "loss": 0.3060870623070514,
+      "macro_f1": 0.8775229632854462,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9180186491241924,
+      "communication_float_bytes": 5020610560,
+      "communication_transmitted_bytes": 5020610560,
+      "epoch": 48,
+      "loss": 0.32830430181056725,
+      "macro_f1": 0.8722871899604797,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9204170938993089,
+      "communication_float_bytes": 5041102848,
+      "communication_transmitted_bytes": 5041102848,
+      "epoch": 49,
+      "loss": 0.33004466542042793,
+      "macro_f1": 0.8694227695465088,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9144106165311549,
+      "communication_float_bytes": 5061595136,
+      "communication_transmitted_bytes": 5061595136,
+      "epoch": 50,
+      "loss": 0.333620529808104,
+      "macro_f1": 0.8641768455505371,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9096154102078537,
+      "communication_float_bytes": 5082087424,
+      "communication_transmitted_bytes": 5082087424,
+      "epoch": 51,
+      "loss": 0.347438626922667,
+      "macro_f1": 0.8611393511295319,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9176090486609075,
+      "communication_float_bytes": 5102579712,
+      "communication_transmitted_bytes": 5102579712,
+      "epoch": 52,
+      "loss": 0.3131435949355364,
+      "macro_f1": 0.8638315558433532,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.922817081099104,
+      "communication_float_bytes": 5123072000,
+      "communication_transmitted_bytes": 5123072000,
+      "epoch": 53,
+      "loss": 0.31153785772621634,
+      "macro_f1": 0.8717026948928833,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9048169140770769,
+      "communication_float_bytes": 5143564288,
+      "communication_transmitted_bytes": 5143564288,
+      "epoch": 54,
+      "loss": 0.38994753621518613,
+      "macro_f1": 0.8501975357532501,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.90441532060642,
+      "communication_float_bytes": 5164056576,
+      "communication_transmitted_bytes": 5164056576,
+      "epoch": 55,
+      "loss": 0.3652912640012801,
+      "macro_f1": 0.8546317756175995,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9100137783365824,
+      "communication_float_bytes": 5184548864,
+      "communication_transmitted_bytes": 5184548864,
+      "epoch": 56,
+      "loss": 0.3283460646867752,
+      "macro_f1": 0.8654809415340423,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9076137524264904,
+      "communication_float_bytes": 5205041152,
+      "communication_transmitted_bytes": 5205041152,
+      "epoch": 57,
+      "loss": 0.3304600108647719,
+      "macro_f1": 0.8634331583976745,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.911209010105452,
+      "communication_float_bytes": 5225533440,
+      "communication_transmitted_bytes": 5225533440,
+      "epoch": 58,
+      "loss": 0.3139109424781054,
+      "macro_f1": 0.8556561768054962,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9152282236773853,
+      "communication_float_bytes": 5246025728,
+      "communication_transmitted_bytes": 5246025728,
+      "epoch": 59,
+      "loss": 0.29545329736429266,
+      "macro_f1": 0.8634240388870239,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9124186104138957,
+      "communication_float_bytes": 5266518016,
+      "communication_transmitted_bytes": 5266518016,
+      "epoch": 60,
+      "loss": 0.31940149050205946,
+      "macro_f1": 0.861484944820404,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9140137653815363,
+      "communication_float_bytes": 5287010304,
+      "communication_transmitted_bytes": 5287010304,
+      "epoch": 61,
+      "loss": 0.28551045870408415,
+      "macro_f1": 0.8661276221275329,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9124281851219298,
+      "communication_float_bytes": 5307502592,
+      "communication_transmitted_bytes": 5307502592,
+      "epoch": 62,
+      "loss": 0.30179286319762466,
+      "macro_f1": 0.8654021859169007,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9132153847622855,
+      "communication_float_bytes": 5327994880,
+      "communication_transmitted_bytes": 5327994880,
+      "epoch": 63,
+      "loss": 0.2910728112095967,
+      "macro_f1": 0.8594225585460663,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9140185590582351,
+      "communication_float_bytes": 5348487168,
+      "communication_transmitted_bytes": 5348487168,
+      "epoch": 64,
+      "loss": 0.28915949901565907,
+      "macro_f1": 0.8558350086212159,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9212154233177408,
+      "communication_float_bytes": 5368979456,
+      "communication_transmitted_bytes": 5368979456,
+      "epoch": 65,
+      "loss": 0.275383221055381,
+      "macro_f1": 0.8707919776439667,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9184154233177407,
+      "communication_float_bytes": 5389471744,
+      "communication_transmitted_bytes": 5389471744,
+      "epoch": 66,
+      "loss": 0.2830874879145995,
+      "macro_f1": 0.8676332890987396,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9224170425436485,
+      "communication_float_bytes": 5409964032,
+      "communication_transmitted_bytes": 5409964032,
+      "epoch": 67,
+      "loss": 0.28750793024664745,
+      "macro_f1": 0.872281688451767,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9232106680416564,
+      "communication_float_bytes": 5430456320,
+      "communication_transmitted_bytes": 5430456320,
+      "epoch": 68,
+      "loss": 0.2916287240455858,
+      "macro_f1": 0.8740680396556855,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9216154617183554,
+      "communication_float_bytes": 5450948608,
+      "communication_transmitted_bytes": 5450948608,
+      "epoch": 69,
+      "loss": 0.2953496355796233,
+      "macro_f1": 0.8694335997104645,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.921618687524807,
+      "communication_float_bytes": 5471440896,
+      "communication_transmitted_bytes": 5471440896,
+      "epoch": 70,
+      "loss": 0.29953913190111053,
+      "macro_f1": 0.8677248179912567,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.921618674724602,
+      "communication_float_bytes": 5491933184,
+      "communication_transmitted_bytes": 5491933184,
+      "epoch": 71,
+      "loss": 0.29594583918806167,
+      "macro_f1": 0.867630809545517,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9228138810479033,
+      "communication_float_bytes": 5512425472,
+      "communication_transmitted_bytes": 5512425472,
+      "epoch": 72,
+      "loss": 0.3001230770605616,
+      "macro_f1": 0.8685784459114074,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9240106808418613,
+      "communication_float_bytes": 5532917760,
+      "communication_transmitted_bytes": 5532917760,
+      "epoch": 73,
+      "loss": 0.3006188859377289,
+      "macro_f1": 0.871104109287262,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9236106808418614,
+      "communication_float_bytes": 5553410048,
+      "communication_transmitted_bytes": 5553410048,
+      "epoch": 74,
+      "loss": 0.30435109944082794,
+      "macro_f1": 0.8707923829555512,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9228106808418612,
+      "communication_float_bytes": 5573902336,
+      "communication_transmitted_bytes": 5573902336,
+      "epoch": 75,
+      "loss": 0.306340053898748,
+      "macro_f1": 0.8688246667385101,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.92321230022261,
+      "communication_float_bytes": 5594394624,
+      "communication_transmitted_bytes": 5594394624,
+      "epoch": 76,
+      "loss": 0.306147453468293,
+      "macro_f1": 0.8694285571575164,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9232106937969071,
+      "communication_float_bytes": 5614886912,
+      "communication_transmitted_bytes": 5614886912,
+      "epoch": 77,
+      "loss": 0.3059874232625589,
+      "macro_f1": 0.8701342105865478,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9228090744161583,
+      "communication_float_bytes": 5635379200,
+      "communication_transmitted_bytes": 5635379200,
+      "epoch": 78,
+      "loss": 0.3112402791157365,
+      "macro_f1": 0.8701940655708313,
+      "stage": "validation"
+    },
+    {
+      "accuracy": 0.9220090744161584,
+      "communication_float_bytes": 5655871488,
+      "communication_transmitted_bytes": 5655871488,
+      "epoch": 79,
+      "loss": 0.31424803285917735,
+      "macro_f1": 0.8698734223842621,
+      "stage": "validation"
+    }
+  ]
+}
